@@ -16,15 +16,9 @@ I document the parts that failed as carefully as the parts that worked.
 | [**VEX 2545A Drivetrain**](https://github.com/Yruea/VEXRobotics) | Gear-ratio and motor-cartridge study that made our robot about 30% faster with about 45% longer battery life. VEX Worlds qualifier. | Competed |
 
 <p>
-  <a href="https://github.com/Yruea/EWI"><img src="https://raw.githubusercontent.com/Yruea/EWI/main/media/ewi-turntable.gif" width="200" alt="Echelis Nightingale body turning in Autodesk Fusion"></a>
+  <a href="https://github.com/Yruea/AngostaOne"><img src="https://raw.githubusercontent.com/Yruea/AngostaOne/main/media/turntable.gif" width="49%" alt="Angosta One in-ear monitor turning and exploding into its parts"></a>
+  <a href="https://github.com/Yruea/Achilles"><img src="https://raw.githubusercontent.com/Yruea/Achilles/main/media/cad/turntable.gif" width="38%" alt="Achilles v3 combat robot turning in CAD"></a>
 </p>
-
-<!-- TODO: add one photo per project in a row here once you have them, e.g.
-<p>
-  <img src="https://raw.githubusercontent.com/Yruea/EWI/main/media/ewi.jpg" width="24%">
-  <img src="..." width="24%"> ...
-</p>
--->
 
 ## What I work with
 
